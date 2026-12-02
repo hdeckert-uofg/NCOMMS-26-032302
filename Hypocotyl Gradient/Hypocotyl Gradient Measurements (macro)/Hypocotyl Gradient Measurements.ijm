@@ -1,4 +1,4 @@
-2026/12/02- wrong version of the script has now been replaced
+//2026/12/02- wrong version of the script has now been replaced
 //This macro requires an open image stack and a .zip file with hypocotyl ROIs
 //IMPORTANT: For best practice, stack needs to median filtered with a 2.0 px kernel
 
